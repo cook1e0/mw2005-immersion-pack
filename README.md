@@ -12,7 +12,7 @@ damage and more). Install any of them, or all three.
 
 ## Install
 
-1. Download the `mw2005-immersion-pack-v*.zip` package from the [latest release](https://github.com/cook1e0/mw2005-immersion-pack/releases/latest).
+1. Download the `mw2005-immersion-pack-v*.zip` package from the [latest release](https://github.com/Neovolter/NFS-Most-Wanted-2005-PCVR-mod/releases/latest).
 2. Copy `dinput8.dll` ([Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader))
    next to `speed.exe`. Skip this if you already have it, e.g. from the
    [widescreen fix](https://github.com/ThirteenAG/WidescreenFixesPack/releases/tag/nfsmw).
